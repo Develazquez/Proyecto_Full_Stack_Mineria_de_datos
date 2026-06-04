@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+duckdb
+xgboost
+scikit-learn
+matplotlib
+seaborn
+jupyter
